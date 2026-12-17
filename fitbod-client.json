@@ -1,7 +1,7 @@
 {
   "client_id": "https://raw.githubusercontent.com/bobthearsonist/muse-oauth-client-metadata/main/fitbod-client.json",
   "client_name": "Muse (Martin's personal agent)",
-  "redirect_uris": ["https://agent.meta.ai/api/hatch/oauth/callback"],
+  "redirect_uris": ["https://agent.meta.ai/api/hatch/oauth/callback", "https://example.com/fitbod-callback"],
   "grant_types": ["authorization_code", "refresh_token"],
   "response_types": ["code"],
   "token_endpoint_auth_method": "none",
